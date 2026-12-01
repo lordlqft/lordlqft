@@ -1,5 +1,6 @@
 # ‼️ About Me:
-- Técnico em Desenvolvimento de Sistemas<br>- 17 Anos
+- Técnico em Desenvolvimento de Sistemas
+- 17 Anos
 
 
 ## 🌐 Socials:
